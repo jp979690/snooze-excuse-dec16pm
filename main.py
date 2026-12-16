@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Writes the entry line to /output/entry.txt."""
+"""
+Revision: README badges and bounty link added.
+Writes the entry line to /output/entry.txt."""
 import os
 
 LINE = "I wasn't snoozing, I was giving my dreams a chance to file a counteroffer."
